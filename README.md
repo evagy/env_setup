@@ -6,11 +6,12 @@ This repository is designed to quickly set up a development environment on a new
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/env_setup.git
+   git clone git@github.com:evagy/env_setup.git
    cd env_setup
    ```
 2. Run the initialization script:
    ```bash
+   chmod +x setup.sh
    ./setup.sh
    ```
 
